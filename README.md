@@ -40,10 +40,14 @@
 ---
 
 ## 🏆 Certifications  
-- Google Data Analytics – Coursera  
 - Innovateathon – 24hr Hackathon  
 - Leadership Certificate – NxtWave  
-- Linux Workshop – PESCE FOSS Club  
+- Linux Workshop – PESCE FOSS Club
+- Google Data Analytics Professional Certificate – Coursera
+- Full Stack Developer Internship Certificate – Pixel Softek Pvt. Ltd., Apr 2026
+- Web Developer Internship Certificate - Persevex., May 2026
+- AIML Virtual Internship supported by Google for Developers – EduSkills
+- The Joy of Computing using Python – NPTEL
 
 ---
 
